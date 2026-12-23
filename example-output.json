@@ -1,0 +1,44 @@
+{
+  "fees_paid": "356.643533050000",
+  "final_gross": "10876.550000",
+  "final_net": "10524.137871950000",
+  "foregone_growth_difference": "-4.231405000000",
+  "gross_return": "0.087655",
+  "net_return": "0.052413787195",
+  "periods": [
+    {
+      "cumulative_fee_paid": "117.0000",
+      "cumulative_wealth_gap": "117.0000",
+      "fixed_fee": "10",
+      "gross_return": "0.07",
+      "gross_value": "10700.00",
+      "net_before_fee": "10700.00",
+      "net_value": "10583.0000",
+      "percentage_fee": "107.0000",
+      "period": 1
+    },
+    {
+      "cumulative_fee_paid": "240.23810000",
+      "cumulative_wealth_gap": "248.42810000",
+      "fixed_fee": "10",
+      "gross_return": "0.07",
+      "gross_value": "11449.0000",
+      "net_before_fee": "11323.810000",
+      "net_value": "11200.57190000",
+      "percentage_fee": "113.23810000",
+      "period": 2
+    },
+    {
+      "cumulative_fee_paid": "356.643533050000",
+      "cumulative_wealth_gap": "352.412128050000",
+      "fixed_fee": "10",
+      "gross_return": "-0.05",
+      "gross_value": "10876.550000",
+      "net_before_fee": "10640.5433050000",
+      "net_value": "10524.137871950000",
+      "percentage_fee": "106.405433050000",
+      "period": 3
+    }
+  ],
+  "wealth_gap": "352.412128050000"
+}

@@ -1,0 +1,20 @@
+{
+  "initial_value": "10000",
+  "periods": [
+    {
+      "gross_return": ".07",
+      "fee_rate": ".01",
+      "fixed_fee": "10"
+    },
+    {
+      "gross_return": ".07",
+      "fee_rate": ".01",
+      "fixed_fee": "10"
+    },
+    {
+      "gross_return": "-.05",
+      "fee_rate": ".01",
+      "fixed_fee": "10"
+    }
+  ]
+}
