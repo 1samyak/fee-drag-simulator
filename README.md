@@ -37,4 +37,6 @@ Python 3.10+ only; JSON file or - (stdin) in, JSON out. Decimal outputs are stri
 python -m unittest -v
 ```
 
+Fixtures are synthetic. No network calls or order placement; not investment, legal or tax advice.
+
 [MIT License](LICENSE).
